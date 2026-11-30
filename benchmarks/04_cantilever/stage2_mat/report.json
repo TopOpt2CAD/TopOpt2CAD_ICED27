@@ -1,0 +1,68 @@
+{
+  "case": "04_cantilever",
+  "poles": {
+    "samples": 48852,
+    "tetrahedra": 361765,
+    "degenerate_tetrahedra": 0,
+    "second_pole_found": 48852,
+    "p1_inner": 429,
+    "inner_by_fallback": 0,
+    "no_inner_pole": 0
+  },
+  "steps": {
+    "voronoi": "scipy Delaunay (Qhull) dual, +8 bounding-box points",
+    "poles": "Amenta-Bern: farthest Voronoi vertex, then farthest on opposite side",
+    "inner_outer": "surface normal side",
+    "connectivity": "surface triangles mapped to inner poles",
+    "smoothing": "neighbour average, 5 iterations",
+    "merge": "greedy, radius 0.25 x design mean edge = 0.1967 mm"
+  },
+  "skeleton_raw": {
+    "vertices": 45634,
+    "faces": 94572,
+    "edges": 140540,
+    "boundary_edges": 54,
+    "manifold_edges": 138867,
+    "non_manifold_edges": 1619,
+    "components": 1,
+    "largest_component_vertex_share": 1.0,
+    "components_over_10_vertices": 1,
+    "vertices_inside_surface": 1.0,
+    "area_mm2": 13005.264201926613,
+    "radius_mm": {
+      "min": 0.6795485034306247,
+      "p05": 1.0883850061897324,
+      "mean": 1.9782692109383957,
+      "p95": 3.064429211453906,
+      "max": 3.757383413491572
+    }
+  },
+  "merged_vertices": 13688,
+  "skeleton": {
+    "vertices": 31946,
+    "faces": 76811,
+    "edges": 108752,
+    "boundary_edges": 1491,
+    "manifold_edges": 97233,
+    "non_manifold_edges": 10028,
+    "components": 1,
+    "largest_component_vertex_share": 1.0,
+    "components_over_10_vertices": 1,
+    "vertices_inside_surface": 1.0,
+    "area_mm2": 11437.621662614194,
+    "radius_mm": {
+      "min": 0.6848841328675866,
+      "p05": 1.1600600110285035,
+      "mean": 2.0431298287450192,
+      "p95": 3.1258715262453065,
+      "max": 3.757383413491572
+    }
+  },
+  "union_of_balls_raw": {
+    "grid_spacing_mm": 1.4382851153101035,
+    "interior_points": 10713,
+    "interior_covered": 0.999813310930645,
+    "exterior_points_covered_fraction": 0.0009099633528420195,
+    "union_over_surface_volume": 1.0168953607766265
+  }
+}

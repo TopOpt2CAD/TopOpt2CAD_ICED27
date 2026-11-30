@@ -1,0 +1,68 @@
+{
+  "case": "02_footbridge",
+  "poles": {
+    "samples": 95746,
+    "tetrahedra": 655428,
+    "degenerate_tetrahedra": 0,
+    "second_pole_found": 95746,
+    "p1_inner": 504,
+    "inner_by_fallback": 0,
+    "no_inner_pole": 0
+  },
+  "steps": {
+    "voronoi": "scipy Delaunay (Qhull) dual, +8 bounding-box points",
+    "poles": "Amenta-Bern: farthest Voronoi vertex, then farthest on opposite side",
+    "inner_outer": "surface normal side",
+    "connectivity": "surface triangles mapped to inner poles",
+    "smoothing": "neighbour average, 5 iterations",
+    "merge": "greedy, radius 0.25 x design mean edge = 0.3203 mm"
+  },
+  "skeleton_raw": {
+    "vertices": 81387,
+    "faces": 176006,
+    "edges": 257708,
+    "boundary_edges": 33,
+    "manifold_edges": 249944,
+    "non_manifold_edges": 7731,
+    "components": 1,
+    "largest_component_vertex_share": 1.0,
+    "components_over_10_vertices": 1,
+    "vertices_inside_surface": 1.0,
+    "area_mm2": 91154.4587399493,
+    "radius_mm": {
+      "min": 1.0846948215114103,
+      "p05": 1.8771559144658472,
+      "mean": 3.4304722504353804,
+      "p95": 5.019560023705151,
+      "max": 5.626388491997085
+    }
+  },
+  "merged_vertices": 17436,
+  "skeleton": {
+    "vertices": 63951,
+    "faces": 155716,
+    "edges": 220080,
+    "boundary_edges": 1711,
+    "manifold_edges": 198584,
+    "non_manifold_edges": 19785,
+    "components": 1,
+    "largest_component_vertex_share": 1.0,
+    "components_over_10_vertices": 1,
+    "vertices_inside_surface": 1.0,
+    "area_mm2": 83466.71592441294,
+    "radius_mm": {
+      "min": 1.1622967287566635,
+      "p05": 2.069034923730107,
+      "mean": 3.4494870655200396,
+      "p95": 5.026601282517765,
+      "max": 5.626388491997085
+    }
+  },
+  "union_of_balls_raw": {
+    "grid_spacing_mm": 2.4209535319134137,
+    "interior_points": 22449,
+    "interior_covered": 0.9995990912735534,
+    "exterior_points_covered_fraction": 0.008602583009339948,
+    "union_over_surface_volume": 1.0681990289099736
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "case": "04_cantilever",
+ "model": "voxel",
+ "level": "fine",
+ "algo2d": 6,
+ "h_mm": 2.2,
+ "curvature_pts": 4.0,
+ "pitch_mm": 3.125,
+ "min_size_mm": 1.1,
+ "netgen_opt": 0,
+ "geom_volume_mm3": 40496.826171875,
+ "mesh_s": 4.1,
+ "nodes": 107665,
+ "elements": 55678,
+ "mesh_volume_mm3": 40496.826171875,
+ "tet_quality_min": 0.06918502377226268,
+ "tets_quality_below_0p01": 0,
+ "boundary_area_mm2": 30625.0,
+ "results": {
+  "tight": {
+   "rule": "tight",
+   "fixed_area_mm2": [
+    2500.0
+   ],
+   "fixed_CAD_area_mm2": [
+    2500.0
+   ],
+   "fixed_area_pct_of_CAD": 100.0,
+   "fixed_nodes": 2672,
+   "loads": {
+    "tip_end_face": {
+     "area_mm2": 39.0625,
+     "CAD_area_mm2": 39.0625,
+     "area_pct_of_CAD": 100.0,
+     "tris": 26
+    }
+   },
+   "applied_N": [
+    0.0,
+    0.0,
+    -0.39062500000000006
+   ],
+   "solver": "CalculiX 2.22 (SPOOLES)",
+   "compliance_J": 2.9997249236909354e-07,
+   "two_strain_energy_J": 2.999724e-07,
+   "reaction_N": [
+    -1.597452e-12,
+    -8.521493e-13,
+    0.390625
+   ],
+   "solve_s": 21.8
+  }
+ },
+ "total_s": 26.7
+}

@@ -1,0 +1,68 @@
+{
+  "case": "01_l_bracket",
+  "poles": {
+    "samples": 56711,
+    "tetrahedra": 399453,
+    "degenerate_tetrahedra": 494,
+    "second_pole_found": 56711,
+    "p1_inner": 67,
+    "inner_by_fallback": 0,
+    "no_inner_pole": 0
+  },
+  "steps": {
+    "voronoi": "scipy Delaunay (Qhull) dual, +8 bounding-box points",
+    "poles": "Amenta-Bern: farthest Voronoi vertex, then farthest on opposite side",
+    "inner_outer": "surface normal side",
+    "connectivity": "surface triangles mapped to inner poles",
+    "smoothing": "neighbour average, 5 iterations",
+    "merge": "greedy, radius 0.25 x design mean edge = 3.1483 mm"
+  },
+  "skeleton_raw": {
+    "vertices": 50475,
+    "faces": 106951,
+    "edges": 157847,
+    "boundary_edges": 69,
+    "manifold_edges": 154610,
+    "non_manifold_edges": 3168,
+    "components": 1,
+    "largest_component_vertex_share": 1.0,
+    "components_over_10_vertices": 1,
+    "vertices_inside_surface": 1.0,
+    "area_mm2": 3692869.9297896842,
+    "radius_mm": {
+      "min": 10.826274496621654,
+      "p05": 15.350597794194568,
+      "mean": 24.388176164232682,
+      "p95": 35.78871720100235,
+      "max": 55.573916619239625
+    }
+  },
+  "merged_vertices": 17134,
+  "skeleton": {
+    "vertices": 33334,
+    "faces": 83034,
+    "edges": 115587,
+    "boundary_edges": 1989,
+    "manifold_edges": 99710,
+    "non_manifold_edges": 13888,
+    "components": 2,
+    "largest_component_vertex_share": 0.99685006299874,
+    "components_over_10_vertices": 2,
+    "vertices_inside_surface": 1.0,
+    "area_mm2": 3233910.2767545087,
+    "radius_mm": {
+      "min": 10.826274496621654,
+      "p05": 16.76186474851805,
+      "mean": 25.20284252784696,
+      "p95": 36.607704981497186,
+      "max": 55.573916619239625
+    }
+  },
+  "union_of_balls_raw": {
+    "grid_spacing_mm": 22.6272448365788,
+    "interior_points": 9698,
+    "interior_covered": 0.9997937719117344,
+    "exterior_points_covered_fraction": 0.00045312018559802805,
+    "union_over_surface_volume": 1.015260878531656
+  }
+}

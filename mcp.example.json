@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "blender": {
+      "type": "stdio",
+      "command": "path/to/blender-mcp/.venv/Scripts/blender-mcp.exe",
+      "args": [],
+      "env": {}
+    },
+    "fusion": {
+      "type": "http",
+      "url": "http://127.0.0.1:27182/mcp"
+    }
+  }
+}

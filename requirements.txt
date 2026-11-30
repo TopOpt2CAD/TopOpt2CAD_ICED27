@@ -1,0 +1,13 @@
+# Python 3.12. Versions used for the benchmarks.
+# stages 1-2 (medial_skeleton.py) and agent/analysis/
+numpy==2.5.4
+scipy==1.18.1
+trimesh==4.12.2
+rtree==1.4.1
+pymeshlab==2025.7.post1
+scikit-image==0.26.0
+networkx==3.7
+matplotlib==3.11.2
+# evaluation/ (FE meshing and the fallback solver); CalculiX 2.22 (ccx) is installed separately, see evaluation/README.md
+gmsh==4.15.2
+pyamg==5.3.0

@@ -1,0 +1,16 @@
+# local environment and tool configuration
+.venv/
+__pycache__/
+*.pyc
+.mcp.json
+work/
+
+# solver output that the scripts regenerate
+*.inp
+*.dat
+*.frd
+*.sta
+*.cvg
+spooles.out
+evaluation/*/logs/
+evaluation/refnd/raw/

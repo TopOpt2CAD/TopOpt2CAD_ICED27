@@ -1,0 +1,56 @@
+{
+ "case": "04_cantilever",
+ "model": "refnd",
+ "level": "fine",
+ "algo2d": 6,
+ "h_mm": 2.2,
+ "curvature_pts": 4.0,
+ "pitch_mm": 3.125,
+ "min_size_mm": 0.8800000000000001,
+ "netgen_opt": 0,
+ "geom_volume_mm3": 32435.701434941122,
+ "surface_volume_mm3": 32348.622816785515,
+ "mesh_s": 14.6,
+ "nodes": 188795,
+ "elements": 105564,
+ "mesh_volume_mm3": 31979.5377589853,
+ "tet_quality_min": 0.00472649704205415,
+ "tets_quality_below_0p01": 11,
+ "boundary_area_mm2": 21804.605531490277,
+ "results": {
+  "tight": {
+   "rule": "tight",
+   "fixed_area_mm2": [
+    2500.0
+   ],
+   "fixed_CAD_area_mm2": [
+    2500.0
+   ],
+   "fixed_area_pct_of_CAD": 100.0,
+   "fixed_nodes": 11078,
+   "loads": {
+    "tip_end_face": {
+     "area_mm2": 39.06250000000001,
+     "CAD_area_mm2": 39.0625,
+     "area_pct_of_CAD": 100.00000000000003,
+     "tris": 119
+    }
+   },
+   "applied_N": [
+    0.0,
+    0.0,
+    -0.39062499999999983
+   ],
+   "solver": "CalculiX 2.22 (SPOOLES)",
+   "compliance_J": 3.69534584031445e-07,
+   "two_strain_energy_J": 3.695346e-07,
+   "reaction_N": [
+    -3.689192e-12,
+    -1.361434e-12,
+    0.390625
+   ],
+   "solve_s": 42.8
+  }
+ },
+ "total_s": 58.8
+}

@@ -1,0 +1,4 @@
+{"01_l_bracket": {"fix": [1], "pad_top": [1]},
+ "02_footbridge": {"fix": [-1, -1], "deck_underside": [-1]},
+ "03_chair": {"fix": [-1, -1, -1, -1], "seat_top": [1], "backrest_front": [-1]},
+ "04_cantilever": {"fix": [-1], "tip_end_face": [1]}}

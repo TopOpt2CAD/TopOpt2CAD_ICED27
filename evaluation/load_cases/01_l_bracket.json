@@ -1,0 +1,71 @@
+{
+  "case": "01_l_bracket",
+  "reference": "Nana et al., Computers & Structures 189 (2017), 62–82. Applied directions follow the figure in reconstructed STEP coordinates.",
+  "source_figure": 21,
+  "boundary_condition_mapping": "Upper plate top face at z=2000 mm fixed; top of the outboard pad at z=1050 mm loaded downward.",
+  "units": "Coordinates and displacement mm; force N; stresses and traction MPa (N/mm²); energy J.",
+  "analysis_assumptions": "Homogeneous, isotropic linear elasticity; ideal fixed translations on the indicated CAD faces. Only the depicted static tractions are applied. Pressures use exposed STEP face areas.",
+  "loading_method": "Constant vector traction integrated on the planar six-node surface triangles, giving one third of each triangle resultant per edge midpoint.",
+  "E_MPa": 69000,
+  "Poisson_ratio": 0.3,
+  "mesh": {
+    "fine_max_target_size_mm": 32,
+    "coarse_max_target_size_mm": 46,
+    "curvature_points_per_circle_coarse_fine": [
+      10,
+      13
+    ]
+  },
+  "fixed_faces": [
+    {
+      "gmsh_step_face_tag": 18,
+      "CAD_area_mm2": 999999.9999999998,
+      "centroid_mm": [
+        500.0,
+        500.0,
+        2000.0
+      ],
+      "bbox_mm": [
+        -1e-07,
+        -1e-07,
+        1999.9999999,
+        1000.0000001,
+        1000.0000001,
+        2000.0000001
+      ]
+    }
+  ],
+  "loads": {
+    "pad_top": {
+      "traction_MPa": [
+        0,
+        0,
+        -1.0
+      ],
+      "faces": [
+        {
+          "gmsh_step_face_tag": 6,
+          "CAD_area_mm2": 100000.0,
+          "centroid_mm": [
+            1950.0,
+            500.0,
+            1050.0
+          ],
+          "bbox_mm": [
+            1899.9999999,
+            -1e-07,
+            1049.9999999,
+            2000.0000001,
+            1000.0000001,
+            1050.0000001
+          ]
+        }
+      ],
+      "resultant_N": [
+        0.0,
+        0.0,
+        -100000.00000000001
+      ]
+    }
+  }
+}

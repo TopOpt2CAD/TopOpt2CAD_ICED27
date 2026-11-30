@@ -1,0 +1,148 @@
+{
+  "case": "01_l_bracket",
+  "source": "voxels.npz:occupied",
+  "pitch_mm": [
+    50.0,
+    50.0,
+    50.0
+  ],
+  "occupied_voxels": 1322,
+  "voxel_volume_mm3": 165250000.0,
+  "steps": {
+    "surface": "marching cubes on binary occupied, level 0.5",
+    "refinement": "MeshLab isotropic explicit remeshing, 10 iterations, target edge 0.25 x pitch, feature angle 30 deg, surface distance check",
+    "smoothing": "umbrella (neighbour average, lambda=1), 10 iterations"
+  },
+  "voxel_raw": {
+    "label": "exact voxel faces (surface_raw.stl)",
+    "vertices": 3616,
+    "faces": 7268,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 165250000.0,
+    "area_mm2": 9085000.0,
+    "mean_edge_mm": 56.90355937288492,
+    "edge_cv": 0.17157287525380993,
+    "triangle_quality": {
+      "mean": 0.8660254037844388,
+      "p05": 0.8660254037844386,
+      "min": 0.8660254037844386
+    },
+    "min_edge_mm": 50.0,
+    "max_edge_mm": 70.71067811865476,
+    "components": 1,
+    "euler": -18,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        2000.0,
+        1000.0,
+        2000.0
+      ]
+    ]
+  },
+  "raw": {
+    "label": "pipeline base surface",
+    "vertices": 3634,
+    "faces": 7304,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 142218750.0,
+    "area_mm2": 7335611.404111594,
+    "mean_edge_mm": 51.44225906577653,
+    "edge_cv": 0.23906970724172452,
+    "triangle_quality": {
+      "mean": 0.8293104150950458,
+      "p05": 0.6,
+      "min": 0.6
+    },
+    "min_edge_mm": 35.35533905932738,
+    "max_edge_mm": 70.71067811865476,
+    "components": 1,
+    "euler": -18,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        2000.0,
+        1000.0,
+        2000.0
+      ]
+    ]
+  },
+  "refined": {
+    "label": "refined",
+    "vertices": 56711,
+    "faces": 113458,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 142218749.99999997,
+    "area_mm2": 7335611.404111594,
+    "mean_edge_mm": 12.593276680148001,
+    "edge_cv": 0.16777988747334366,
+    "triangle_quality": {
+      "mean": 0.9129784627350352,
+      "p05": 0.8164965809277236,
+      "min": 0.4898979485566356
+    },
+    "min_edge_mm": 5.432697282868478,
+    "max_edge_mm": 25.0,
+    "components": 1,
+    "euler": -18,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        2000.0,
+        1000.0,
+        2000.0
+      ]
+    ]
+  },
+  "smoothed": {
+    "label": "smoothed (MAT input)",
+    "vertices": 56711,
+    "faces": 113458,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 114500429.18489985,
+    "area_mm2": 6063473.033960829,
+    "mean_edge_mm": 11.3136224182894,
+    "edge_cv": 0.20161738918764613,
+    "triangle_quality": {
+      "mean": 0.9192722195943508,
+      "p05": 0.7220541779666914,
+      "min": 0.57493914320124
+    },
+    "min_edge_mm": 3.4708299425972626,
+    "max_edge_mm": 20.23124271508932,
+    "components": 1,
+    "euler": -18,
+    "bounds_mm": [
+      [
+        0.46521756290661775,
+        0.1666106195144436,
+        1.5395611248887326
+      ],
+      [
+        1998.9314348782614,
+        999.7995060480175,
+        1999.9999999999995
+      ]
+    ]
+  },
+  "volume_change_smoothing": -0.19489920151245965,
+  "volume_change_vs_voxels": -0.3071078415437225,
+  "topology_preserved": true,
+  "self_intersections_checked": false
+}

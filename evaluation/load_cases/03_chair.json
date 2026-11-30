@@ -1,0 +1,153 @@
+{
+  "case": "03_chair",
+  "reference": "Nana et al., Computers & Structures 189 (2017), 62–82. Applied directions follow the figure in reconstructed STEP coordinates.",
+  "source_figure": 1,
+  "boundary_condition_mapping": "Four foot undersides at z=0 fixed; combined seat-top load at z=457.2 mm and backrest load on the front face of the top bar at y=292.1 mm. STEP +Y points toward the back.",
+  "units": "Coordinates and displacement mm; force N; stresses and traction MPa (N/mm²); energy J.",
+  "analysis_assumptions": "Homogeneous, isotropic linear elasticity; ideal fixed translations on the indicated CAD faces. Only the depicted static tractions are applied. Pressures use exposed STEP face areas.",
+  "loading_method": "Constant vector traction integrated on the planar six-node surface triangles, giving one third of each triangle resultant per edge midpoint.",
+  "E_MPa": 69000,
+  "Poisson_ratio": 0.33,
+  "mesh": {
+    "fine_max_target_size_mm": 9,
+    "coarse_max_target_size_mm": 13,
+    "curvature_points_per_circle_coarse_fine": [
+      10,
+      13
+    ]
+  },
+  "fixed_faces": [
+    {
+      "gmsh_step_face_tag": 6,
+      "CAD_area_mm2": 645.1599999999987,
+      "centroid_mm": [
+        292.1,
+        342.90000000000003,
+        0.0
+      ],
+      "bbox_mm": [
+        279.3999999,
+        330.1999999,
+        -1e-07,
+        304.80000010000003,
+        355.60000010000005,
+        1e-07
+      ]
+    },
+    {
+      "gmsh_step_face_tag": 13,
+      "CAD_area_mm2": 645.1599999999993,
+      "centroid_mm": [
+        12.7,
+        342.90000000000003,
+        0.0
+      ],
+      "bbox_mm": [
+        -1e-07,
+        330.1999999,
+        -1e-07,
+        25.4000001,
+        355.60000010000005,
+        1e-07
+      ]
+    },
+    {
+      "gmsh_step_face_tag": 20,
+      "CAD_area_mm2": 645.1599999999993,
+      "centroid_mm": [
+        292.1,
+        12.7,
+        0.0
+      ],
+      "bbox_mm": [
+        279.3999999,
+        -1e-07,
+        -1e-07,
+        304.80000010000003,
+        25.4000001,
+        1e-07
+      ]
+    },
+    {
+      "gmsh_step_face_tag": 26,
+      "CAD_area_mm2": 645.1599999999999,
+      "centroid_mm": [
+        12.7,
+        12.7,
+        0.0
+      ],
+      "bbox_mm": [
+        -1e-07,
+        -1e-07,
+        -1e-07,
+        25.4000001,
+        25.4000001,
+        1e-07
+      ]
+    }
+  ],
+  "loads": {
+    "seat_top": {
+      "traction_MPa": [
+        0,
+        0,
+        -0.0172
+      ],
+      "faces": [
+        {
+          "gmsh_step_face_tag": 42,
+          "CAD_area_mm2": 92553.28465198001,
+          "centroid_mm": [
+            152.42093823722539,
+            151.8306410867184,
+            457.20000000000005
+          ],
+          "bbox_mm": [
+            -0.0004285293582521933,
+            -0.0004285293582521933,
+            457.1995714704557,
+            304.80042852935827,
+            304.80042852935827,
+            457.20042852935825
+          ]
+        }
+      ],
+      "resultant_N": [
+        0.0,
+        0.0,
+        -1592.0575095645645
+      ]
+    },
+    "backrest_front": {
+      "traction_MPa": [
+        0,
+        0.008,
+        0
+      ],
+      "faces": [
+        {
+          "gmsh_step_face_tag": 29,
+          "CAD_area_mm2": 7741.920000000026,
+          "centroid_mm": [
+            152.4,
+            292.1,
+            749.3
+          ],
+          "bbox_mm": [
+            -1e-07,
+            292.0999999,
+            736.5999999,
+            304.80000010000003,
+            292.10000010000005,
+            762.0000001
+          ]
+        }
+      ],
+      "resultant_N": [
+        0.0,
+        61.93536000000023,
+        0.0
+      ]
+    }
+  }
+}
